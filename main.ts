@@ -10,6 +10,7 @@ let humidity_limit = 50
 LED_Strip.clear()
 LED_Strip.show()
 pins.setPull(DigitalPin.P13, PinPullMode.PullUp)
+basic.showIcon(IconNames.Heart)
 basic.forever(function () {
     LED_Light_Meter.showBarGraph(input.lightLevel(), 255)
     serial.writeLine("" + (input.lightLevel()))
